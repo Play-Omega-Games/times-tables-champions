@@ -1,0 +1,1962 @@
+{
+ "meta": {
+  "plan": "Times Tables Champions",
+  "shelf": "Story Shelf",
+  "ages": "7 to 10",
+  "minutes": 5,
+  "families": 13,
+  "facts": 169,
+  "usual_settings": [
+   "Age 8",
+   "2s",
+   "After school, 4:00 PM",
+   "3 days (Mon, Wed, Fri)",
+   "Today"
+  ],
+  "base_order": [
+   2,
+   5,
+   10,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   11,
+   12,
+   1,
+   0
+  ],
+  "start_orders": {
+   "2s": [
+    2,
+    5,
+    10,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    1,
+    0
+   ],
+   "5s and 10s": [
+    5,
+    10,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    1,
+    0
+   ],
+   "pick": "the picked table first, then base_order without it"
+  },
+  "intro_order": [
+   1,
+   2,
+   10,
+   5,
+   3,
+   4,
+   6,
+   11,
+   12,
+   7,
+   8,
+   9,
+   0
+  ],
+  "new_facts_per_practice": {
+   "7": 3,
+   "8": 4,
+   "9 to 10": 4
+  },
+  "max_questions": 10,
+  "max_due_missed": 4,
+  "max_due_review": 3,
+  "boxes": {
+   "0": {
+    "name": "Again soon",
+    "interval_practice_days": 1
+   },
+   "1": {
+    "name": "Learning",
+    "interval_practice_days": 2
+   },
+   "2": {
+    "name": "Getting there",
+    "interval_practice_days": 3
+   },
+   "3": {
+    "name": "Solid",
+    "interval_practice_days": 5
+   },
+   "4": {
+    "name": "Champion",
+    "interval_practice_days": 8
+   }
+  },
+  "champion_box": 3,
+  "unanswered_rule": "After two unanswered deliveries in a row, send one short 'Ready when you are.' line once and hold new practices until the owner answers or says they are ready.",
+  "sources": "Every prompt, game, trick and explanation is written by Omega Games. Multiplication facts are not owned by anyone.",
+  "next_shelf": {
+   "heading": "When you're ready for more",
+   "picks": [
+    {
+     "name": "Daily Puzzle Break",
+     "why": "A short puzzle to chew on, also on the Story Shelf.",
+     "url": "https://x.ai/bot/94sNs4l02n5bzdldeDIk7"
+    },
+    {
+     "name": "Map of the Week",
+     "why": "One map skill a week for ages 7 to 12.",
+     "url": "https://x.ai/bot/lMJu-vhgARVmURilFWnfG"
+    },
+    {
+     "name": "Kitchen Science Lab",
+     "why": "One weekend experiment a week for ages 5 to 12.",
+     "url": "https://x.ai/bot/D_0GYcMaRUvF_7XeN1HVQ"
+    }
+   ]
+  },
+  "contact": "Questions or ideas? Contact Omega Games at john@playomega.games.",
+  "license": "Plan text by Omega Games, CC0 1.0.",
+  "orders": {
+   "2s": [
+    "t2",
+    "t5",
+    "t10",
+    "t3",
+    "t4",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t11",
+    "t12",
+    "t1",
+    "t0"
+   ],
+   "5s and 10s": [
+    "t5",
+    "t10",
+    "t2",
+    "t3",
+    "t4",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t11",
+    "t12",
+    "t1",
+    "t0"
+   ],
+   "pick 0s": [
+    "t0",
+    "t2",
+    "t5",
+    "t10",
+    "t3",
+    "t4",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t11",
+    "t12",
+    "t1"
+   ],
+   "pick 1s": [
+    "t1",
+    "t2",
+    "t5",
+    "t10",
+    "t3",
+    "t4",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t11",
+    "t12",
+    "t0"
+   ],
+   "pick 2s": [
+    "t2",
+    "t5",
+    "t10",
+    "t3",
+    "t4",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t11",
+    "t12",
+    "t1",
+    "t0"
+   ],
+   "pick 3s": [
+    "t3",
+    "t2",
+    "t5",
+    "t10",
+    "t4",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t11",
+    "t12",
+    "t1",
+    "t0"
+   ],
+   "pick 4s": [
+    "t4",
+    "t2",
+    "t5",
+    "t10",
+    "t3",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t11",
+    "t12",
+    "t1",
+    "t0"
+   ],
+   "pick 5s": [
+    "t5",
+    "t2",
+    "t10",
+    "t3",
+    "t4",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t11",
+    "t12",
+    "t1",
+    "t0"
+   ],
+   "pick 6s": [
+    "t6",
+    "t2",
+    "t5",
+    "t10",
+    "t3",
+    "t4",
+    "t7",
+    "t8",
+    "t9",
+    "t11",
+    "t12",
+    "t1",
+    "t0"
+   ],
+   "pick 7s": [
+    "t7",
+    "t2",
+    "t5",
+    "t10",
+    "t3",
+    "t4",
+    "t6",
+    "t8",
+    "t9",
+    "t11",
+    "t12",
+    "t1",
+    "t0"
+   ],
+   "pick 8s": [
+    "t8",
+    "t2",
+    "t5",
+    "t10",
+    "t3",
+    "t4",
+    "t6",
+    "t7",
+    "t9",
+    "t11",
+    "t12",
+    "t1",
+    "t0"
+   ],
+   "pick 9s": [
+    "t9",
+    "t2",
+    "t5",
+    "t10",
+    "t3",
+    "t4",
+    "t6",
+    "t7",
+    "t8",
+    "t11",
+    "t12",
+    "t1",
+    "t0"
+   ],
+   "pick 10s": [
+    "t10",
+    "t2",
+    "t5",
+    "t3",
+    "t4",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t11",
+    "t12",
+    "t1",
+    "t0"
+   ],
+   "pick 11s": [
+    "t11",
+    "t2",
+    "t5",
+    "t10",
+    "t3",
+    "t4",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t12",
+    "t1",
+    "t0"
+   ],
+   "pick 12s": [
+    "t12",
+    "t2",
+    "t5",
+    "t10",
+    "t3",
+    "t4",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t11",
+    "t1",
+    "t0"
+   ]
+  }
+ },
+ "families": [
+  {
+   "table": 0,
+   "name": "0s",
+   "trick": "Any number of empty groups is still nothing. 0 times anything is 0.",
+   "skip_count": "0, 0, 0, 0. Every hop lands on 0.",
+   "story": "Zero bags of apples hold zero apples, however many bags you line up.",
+   "example": "6 x 0 = 0",
+   "id": "t0",
+   "facts": [
+    {
+     "id": "0x0",
+     "a": 0,
+     "b": 0,
+     "product": 0,
+     "twin": "0x0"
+    },
+    {
+     "id": "0x1",
+     "a": 0,
+     "b": 1,
+     "product": 0,
+     "twin": "1x0"
+    },
+    {
+     "id": "0x2",
+     "a": 0,
+     "b": 2,
+     "product": 0,
+     "twin": "2x0"
+    },
+    {
+     "id": "0x3",
+     "a": 0,
+     "b": 3,
+     "product": 0,
+     "twin": "3x0"
+    },
+    {
+     "id": "0x4",
+     "a": 0,
+     "b": 4,
+     "product": 0,
+     "twin": "4x0"
+    },
+    {
+     "id": "0x5",
+     "a": 0,
+     "b": 5,
+     "product": 0,
+     "twin": "5x0"
+    },
+    {
+     "id": "0x6",
+     "a": 0,
+     "b": 6,
+     "product": 0,
+     "twin": "6x0"
+    },
+    {
+     "id": "0x7",
+     "a": 0,
+     "b": 7,
+     "product": 0,
+     "twin": "7x0"
+    },
+    {
+     "id": "0x8",
+     "a": 0,
+     "b": 8,
+     "product": 0,
+     "twin": "8x0"
+    },
+    {
+     "id": "0x9",
+     "a": 0,
+     "b": 9,
+     "product": 0,
+     "twin": "9x0"
+    },
+    {
+     "id": "0x10",
+     "a": 0,
+     "b": 10,
+     "product": 0,
+     "twin": "10x0"
+    },
+    {
+     "id": "0x11",
+     "a": 0,
+     "b": 11,
+     "product": 0,
+     "twin": "11x0"
+    },
+    {
+     "id": "0x12",
+     "a": 0,
+     "b": 12,
+     "product": 0,
+     "twin": "12x0"
+    }
+   ],
+   "intro": [
+    "0x1",
+    "0x2",
+    "0x10",
+    "0x5",
+    "0x3",
+    "0x4",
+    "0x6",
+    "0x11",
+    "0x12",
+    "0x7",
+    "0x8",
+    "0x9",
+    "0x0"
+   ]
+  },
+  {
+   "table": 1,
+   "name": "1s",
+   "trick": "Groups of one keep the number the same. 1 times a number is that number.",
+   "skip_count": "1, 2, 3, 4. Counting by ones is just counting.",
+   "story": "One sticker on each card: seven cards hold seven stickers.",
+   "example": "7 x 1 = 7",
+   "id": "t1",
+   "facts": [
+    {
+     "id": "1x0",
+     "a": 1,
+     "b": 0,
+     "product": 0,
+     "twin": "0x1"
+    },
+    {
+     "id": "1x1",
+     "a": 1,
+     "b": 1,
+     "product": 1,
+     "twin": "1x1"
+    },
+    {
+     "id": "1x2",
+     "a": 1,
+     "b": 2,
+     "product": 2,
+     "twin": "2x1"
+    },
+    {
+     "id": "1x3",
+     "a": 1,
+     "b": 3,
+     "product": 3,
+     "twin": "3x1"
+    },
+    {
+     "id": "1x4",
+     "a": 1,
+     "b": 4,
+     "product": 4,
+     "twin": "4x1"
+    },
+    {
+     "id": "1x5",
+     "a": 1,
+     "b": 5,
+     "product": 5,
+     "twin": "5x1"
+    },
+    {
+     "id": "1x6",
+     "a": 1,
+     "b": 6,
+     "product": 6,
+     "twin": "6x1"
+    },
+    {
+     "id": "1x7",
+     "a": 1,
+     "b": 7,
+     "product": 7,
+     "twin": "7x1"
+    },
+    {
+     "id": "1x8",
+     "a": 1,
+     "b": 8,
+     "product": 8,
+     "twin": "8x1"
+    },
+    {
+     "id": "1x9",
+     "a": 1,
+     "b": 9,
+     "product": 9,
+     "twin": "9x1"
+    },
+    {
+     "id": "1x10",
+     "a": 1,
+     "b": 10,
+     "product": 10,
+     "twin": "10x1"
+    },
+    {
+     "id": "1x11",
+     "a": 1,
+     "b": 11,
+     "product": 11,
+     "twin": "11x1"
+    },
+    {
+     "id": "1x12",
+     "a": 1,
+     "b": 12,
+     "product": 12,
+     "twin": "12x1"
+    }
+   ],
+   "intro": [
+    "1x1",
+    "1x2",
+    "1x10",
+    "1x5",
+    "1x3",
+    "1x4",
+    "1x6",
+    "1x11",
+    "1x12",
+    "1x7",
+    "1x8",
+    "1x9",
+    "1x0"
+   ]
+  },
+  {
+   "table": 2,
+   "name": "2s",
+   "trick": "The 2s are the even numbers. Doubling a number is the same as adding it to itself.",
+   "skip_count": "2, 4, 6, 8, 10, 12. Count by twos, like pairs of shoes.",
+   "story": "Every bike has 2 wheels, so 6 bikes have 12 wheels.",
+   "example": "6 x 2 = 12",
+   "id": "t2",
+   "facts": [
+    {
+     "id": "2x0",
+     "a": 2,
+     "b": 0,
+     "product": 0,
+     "twin": "0x2"
+    },
+    {
+     "id": "2x1",
+     "a": 2,
+     "b": 1,
+     "product": 2,
+     "twin": "1x2"
+    },
+    {
+     "id": "2x2",
+     "a": 2,
+     "b": 2,
+     "product": 4,
+     "twin": "2x2"
+    },
+    {
+     "id": "2x3",
+     "a": 2,
+     "b": 3,
+     "product": 6,
+     "twin": "3x2"
+    },
+    {
+     "id": "2x4",
+     "a": 2,
+     "b": 4,
+     "product": 8,
+     "twin": "4x2"
+    },
+    {
+     "id": "2x5",
+     "a": 2,
+     "b": 5,
+     "product": 10,
+     "twin": "5x2"
+    },
+    {
+     "id": "2x6",
+     "a": 2,
+     "b": 6,
+     "product": 12,
+     "twin": "6x2"
+    },
+    {
+     "id": "2x7",
+     "a": 2,
+     "b": 7,
+     "product": 14,
+     "twin": "7x2"
+    },
+    {
+     "id": "2x8",
+     "a": 2,
+     "b": 8,
+     "product": 16,
+     "twin": "8x2"
+    },
+    {
+     "id": "2x9",
+     "a": 2,
+     "b": 9,
+     "product": 18,
+     "twin": "9x2"
+    },
+    {
+     "id": "2x10",
+     "a": 2,
+     "b": 10,
+     "product": 20,
+     "twin": "10x2"
+    },
+    {
+     "id": "2x11",
+     "a": 2,
+     "b": 11,
+     "product": 22,
+     "twin": "11x2"
+    },
+    {
+     "id": "2x12",
+     "a": 2,
+     "b": 12,
+     "product": 24,
+     "twin": "12x2"
+    }
+   ],
+   "intro": [
+    "2x1",
+    "2x2",
+    "2x10",
+    "2x5",
+    "2x3",
+    "2x4",
+    "2x6",
+    "2x11",
+    "2x12",
+    "2x7",
+    "2x8",
+    "2x9",
+    "2x0"
+   ]
+  },
+  {
+   "table": 3,
+   "name": "3s",
+   "trick": "Add the digits of the answer. For the 3s, the digits add up to 3, 6 or 9.",
+   "skip_count": "3, 6, 9, 12, 15, 18. Count by threes, like wheels on tricycles.",
+   "story": "Each tricycle has 3 wheels, so 4 tricycles have 12 wheels.",
+   "example": "4 x 3 = 12",
+   "id": "t3",
+   "facts": [
+    {
+     "id": "3x0",
+     "a": 3,
+     "b": 0,
+     "product": 0,
+     "twin": "0x3"
+    },
+    {
+     "id": "3x1",
+     "a": 3,
+     "b": 1,
+     "product": 3,
+     "twin": "1x3"
+    },
+    {
+     "id": "3x2",
+     "a": 3,
+     "b": 2,
+     "product": 6,
+     "twin": "2x3"
+    },
+    {
+     "id": "3x3",
+     "a": 3,
+     "b": 3,
+     "product": 9,
+     "twin": "3x3"
+    },
+    {
+     "id": "3x4",
+     "a": 3,
+     "b": 4,
+     "product": 12,
+     "twin": "4x3"
+    },
+    {
+     "id": "3x5",
+     "a": 3,
+     "b": 5,
+     "product": 15,
+     "twin": "5x3"
+    },
+    {
+     "id": "3x6",
+     "a": 3,
+     "b": 6,
+     "product": 18,
+     "twin": "6x3"
+    },
+    {
+     "id": "3x7",
+     "a": 3,
+     "b": 7,
+     "product": 21,
+     "twin": "7x3"
+    },
+    {
+     "id": "3x8",
+     "a": 3,
+     "b": 8,
+     "product": 24,
+     "twin": "8x3"
+    },
+    {
+     "id": "3x9",
+     "a": 3,
+     "b": 9,
+     "product": 27,
+     "twin": "9x3"
+    },
+    {
+     "id": "3x10",
+     "a": 3,
+     "b": 10,
+     "product": 30,
+     "twin": "10x3"
+    },
+    {
+     "id": "3x11",
+     "a": 3,
+     "b": 11,
+     "product": 33,
+     "twin": "11x3"
+    },
+    {
+     "id": "3x12",
+     "a": 3,
+     "b": 12,
+     "product": 36,
+     "twin": "12x3"
+    }
+   ],
+   "intro": [
+    "3x1",
+    "3x2",
+    "3x10",
+    "3x5",
+    "3x3",
+    "3x4",
+    "3x6",
+    "3x11",
+    "3x12",
+    "3x7",
+    "3x8",
+    "3x9",
+    "3x0"
+   ]
+  },
+  {
+   "table": 4,
+   "name": "4s",
+   "trick": "Double the number, then double again. 4 times 6 is 6 doubled to 12, doubled again to 24.",
+   "skip_count": "4, 8, 12, 16, 20, 24. Count by fours, like legs on chairs.",
+   "story": "Each chair has 4 legs, so 5 chairs have 20 legs.",
+   "example": "5 x 4 = 20",
+   "id": "t4",
+   "facts": [
+    {
+     "id": "4x0",
+     "a": 4,
+     "b": 0,
+     "product": 0,
+     "twin": "0x4"
+    },
+    {
+     "id": "4x1",
+     "a": 4,
+     "b": 1,
+     "product": 4,
+     "twin": "1x4"
+    },
+    {
+     "id": "4x2",
+     "a": 4,
+     "b": 2,
+     "product": 8,
+     "twin": "2x4"
+    },
+    {
+     "id": "4x3",
+     "a": 4,
+     "b": 3,
+     "product": 12,
+     "twin": "3x4"
+    },
+    {
+     "id": "4x4",
+     "a": 4,
+     "b": 4,
+     "product": 16,
+     "twin": "4x4"
+    },
+    {
+     "id": "4x5",
+     "a": 4,
+     "b": 5,
+     "product": 20,
+     "twin": "5x4"
+    },
+    {
+     "id": "4x6",
+     "a": 4,
+     "b": 6,
+     "product": 24,
+     "twin": "6x4"
+    },
+    {
+     "id": "4x7",
+     "a": 4,
+     "b": 7,
+     "product": 28,
+     "twin": "7x4"
+    },
+    {
+     "id": "4x8",
+     "a": 4,
+     "b": 8,
+     "product": 32,
+     "twin": "8x4"
+    },
+    {
+     "id": "4x9",
+     "a": 4,
+     "b": 9,
+     "product": 36,
+     "twin": "9x4"
+    },
+    {
+     "id": "4x10",
+     "a": 4,
+     "b": 10,
+     "product": 40,
+     "twin": "10x4"
+    },
+    {
+     "id": "4x11",
+     "a": 4,
+     "b": 11,
+     "product": 44,
+     "twin": "11x4"
+    },
+    {
+     "id": "4x12",
+     "a": 4,
+     "b": 12,
+     "product": 48,
+     "twin": "12x4"
+    }
+   ],
+   "intro": [
+    "4x1",
+    "4x2",
+    "4x10",
+    "4x5",
+    "4x3",
+    "4x4",
+    "4x6",
+    "4x11",
+    "4x12",
+    "4x7",
+    "4x8",
+    "4x9",
+    "4x0"
+   ]
+  },
+  {
+   "table": 5,
+   "name": "5s",
+   "trick": "The 5s always end in 0 or 5. Count by fives like counting nickels.",
+   "skip_count": "5, 10, 15, 20, 25, 30. Count by fives on one hand at a time.",
+   "story": "Each hand has 5 fingers, so 4 hands have 20 fingers.",
+   "example": "4 x 5 = 20",
+   "id": "t5",
+   "facts": [
+    {
+     "id": "5x0",
+     "a": 5,
+     "b": 0,
+     "product": 0,
+     "twin": "0x5"
+    },
+    {
+     "id": "5x1",
+     "a": 5,
+     "b": 1,
+     "product": 5,
+     "twin": "1x5"
+    },
+    {
+     "id": "5x2",
+     "a": 5,
+     "b": 2,
+     "product": 10,
+     "twin": "2x5"
+    },
+    {
+     "id": "5x3",
+     "a": 5,
+     "b": 3,
+     "product": 15,
+     "twin": "3x5"
+    },
+    {
+     "id": "5x4",
+     "a": 5,
+     "b": 4,
+     "product": 20,
+     "twin": "4x5"
+    },
+    {
+     "id": "5x5",
+     "a": 5,
+     "b": 5,
+     "product": 25,
+     "twin": "5x5"
+    },
+    {
+     "id": "5x6",
+     "a": 5,
+     "b": 6,
+     "product": 30,
+     "twin": "6x5"
+    },
+    {
+     "id": "5x7",
+     "a": 5,
+     "b": 7,
+     "product": 35,
+     "twin": "7x5"
+    },
+    {
+     "id": "5x8",
+     "a": 5,
+     "b": 8,
+     "product": 40,
+     "twin": "8x5"
+    },
+    {
+     "id": "5x9",
+     "a": 5,
+     "b": 9,
+     "product": 45,
+     "twin": "9x5"
+    },
+    {
+     "id": "5x10",
+     "a": 5,
+     "b": 10,
+     "product": 50,
+     "twin": "10x5"
+    },
+    {
+     "id": "5x11",
+     "a": 5,
+     "b": 11,
+     "product": 55,
+     "twin": "11x5"
+    },
+    {
+     "id": "5x12",
+     "a": 5,
+     "b": 12,
+     "product": 60,
+     "twin": "12x5"
+    }
+   ],
+   "intro": [
+    "5x1",
+    "5x2",
+    "5x10",
+    "5x5",
+    "5x3",
+    "5x4",
+    "5x6",
+    "5x11",
+    "5x12",
+    "5x7",
+    "5x8",
+    "5x9",
+    "5x0"
+   ]
+  },
+  {
+   "table": 6,
+   "name": "6s",
+   "trick": "The 6s are the 5s plus one more group. 6 x 7 is 5 x 7 plus 7, so 35 plus 7 is 42.",
+   "skip_count": "6, 12, 18, 24, 30, 36. Count by sixes, like eggs in half dozens.",
+   "story": "Half a dozen eggs is 6, so 3 half dozens make 18 eggs.",
+   "example": "3 x 6 = 18",
+   "id": "t6",
+   "facts": [
+    {
+     "id": "6x0",
+     "a": 6,
+     "b": 0,
+     "product": 0,
+     "twin": "0x6"
+    },
+    {
+     "id": "6x1",
+     "a": 6,
+     "b": 1,
+     "product": 6,
+     "twin": "1x6"
+    },
+    {
+     "id": "6x2",
+     "a": 6,
+     "b": 2,
+     "product": 12,
+     "twin": "2x6"
+    },
+    {
+     "id": "6x3",
+     "a": 6,
+     "b": 3,
+     "product": 18,
+     "twin": "3x6"
+    },
+    {
+     "id": "6x4",
+     "a": 6,
+     "b": 4,
+     "product": 24,
+     "twin": "4x6"
+    },
+    {
+     "id": "6x5",
+     "a": 6,
+     "b": 5,
+     "product": 30,
+     "twin": "5x6"
+    },
+    {
+     "id": "6x6",
+     "a": 6,
+     "b": 6,
+     "product": 36,
+     "twin": "6x6"
+    },
+    {
+     "id": "6x7",
+     "a": 6,
+     "b": 7,
+     "product": 42,
+     "twin": "7x6"
+    },
+    {
+     "id": "6x8",
+     "a": 6,
+     "b": 8,
+     "product": 48,
+     "twin": "8x6"
+    },
+    {
+     "id": "6x9",
+     "a": 6,
+     "b": 9,
+     "product": 54,
+     "twin": "9x6"
+    },
+    {
+     "id": "6x10",
+     "a": 6,
+     "b": 10,
+     "product": 60,
+     "twin": "10x6"
+    },
+    {
+     "id": "6x11",
+     "a": 6,
+     "b": 11,
+     "product": 66,
+     "twin": "11x6"
+    },
+    {
+     "id": "6x12",
+     "a": 6,
+     "b": 12,
+     "product": 72,
+     "twin": "12x6"
+    }
+   ],
+   "intro": [
+    "6x1",
+    "6x2",
+    "6x10",
+    "6x5",
+    "6x3",
+    "6x4",
+    "6x6",
+    "6x11",
+    "6x12",
+    "6x7",
+    "6x8",
+    "6x9",
+    "6x0"
+   ]
+  },
+  {
+   "table": 7,
+   "name": "7s",
+   "trick": "Break 7 into 5 and 2. 7 x 6 is 5 x 6 plus 2 x 6, so 30 plus 12 is 42.",
+   "skip_count": "7, 14, 21, 28, 35, 42. Count by sevens, one day for each day of the week.",
+   "story": "A week has 7 days, so 3 weeks have 21 days.",
+   "example": "3 x 7 = 21",
+   "id": "t7",
+   "facts": [
+    {
+     "id": "7x0",
+     "a": 7,
+     "b": 0,
+     "product": 0,
+     "twin": "0x7"
+    },
+    {
+     "id": "7x1",
+     "a": 7,
+     "b": 1,
+     "product": 7,
+     "twin": "1x7"
+    },
+    {
+     "id": "7x2",
+     "a": 7,
+     "b": 2,
+     "product": 14,
+     "twin": "2x7"
+    },
+    {
+     "id": "7x3",
+     "a": 7,
+     "b": 3,
+     "product": 21,
+     "twin": "3x7"
+    },
+    {
+     "id": "7x4",
+     "a": 7,
+     "b": 4,
+     "product": 28,
+     "twin": "4x7"
+    },
+    {
+     "id": "7x5",
+     "a": 7,
+     "b": 5,
+     "product": 35,
+     "twin": "5x7"
+    },
+    {
+     "id": "7x6",
+     "a": 7,
+     "b": 6,
+     "product": 42,
+     "twin": "6x7"
+    },
+    {
+     "id": "7x7",
+     "a": 7,
+     "b": 7,
+     "product": 49,
+     "twin": "7x7"
+    },
+    {
+     "id": "7x8",
+     "a": 7,
+     "b": 8,
+     "product": 56,
+     "twin": "8x7"
+    },
+    {
+     "id": "7x9",
+     "a": 7,
+     "b": 9,
+     "product": 63,
+     "twin": "9x7"
+    },
+    {
+     "id": "7x10",
+     "a": 7,
+     "b": 10,
+     "product": 70,
+     "twin": "10x7"
+    },
+    {
+     "id": "7x11",
+     "a": 7,
+     "b": 11,
+     "product": 77,
+     "twin": "11x7"
+    },
+    {
+     "id": "7x12",
+     "a": 7,
+     "b": 12,
+     "product": 84,
+     "twin": "12x7"
+    }
+   ],
+   "intro": [
+    "7x1",
+    "7x2",
+    "7x10",
+    "7x5",
+    "7x3",
+    "7x4",
+    "7x6",
+    "7x11",
+    "7x12",
+    "7x7",
+    "7x8",
+    "7x9",
+    "7x0"
+   ]
+  },
+  {
+   "table": 8,
+   "name": "8s",
+   "trick": "Double three times. 8 x 3 is 3 doubled to 6, doubled to 12, doubled to 24.",
+   "skip_count": "8, 16, 24, 32, 40, 48. Count by eights, like legs on spiders.",
+   "story": "A spider has 8 legs, so 2 spiders have 16 legs.",
+   "example": "2 x 8 = 16",
+   "id": "t8",
+   "facts": [
+    {
+     "id": "8x0",
+     "a": 8,
+     "b": 0,
+     "product": 0,
+     "twin": "0x8"
+    },
+    {
+     "id": "8x1",
+     "a": 8,
+     "b": 1,
+     "product": 8,
+     "twin": "1x8"
+    },
+    {
+     "id": "8x2",
+     "a": 8,
+     "b": 2,
+     "product": 16,
+     "twin": "2x8"
+    },
+    {
+     "id": "8x3",
+     "a": 8,
+     "b": 3,
+     "product": 24,
+     "twin": "3x8"
+    },
+    {
+     "id": "8x4",
+     "a": 8,
+     "b": 4,
+     "product": 32,
+     "twin": "4x8"
+    },
+    {
+     "id": "8x5",
+     "a": 8,
+     "b": 5,
+     "product": 40,
+     "twin": "5x8"
+    },
+    {
+     "id": "8x6",
+     "a": 8,
+     "b": 6,
+     "product": 48,
+     "twin": "6x8"
+    },
+    {
+     "id": "8x7",
+     "a": 8,
+     "b": 7,
+     "product": 56,
+     "twin": "7x8"
+    },
+    {
+     "id": "8x8",
+     "a": 8,
+     "b": 8,
+     "product": 64,
+     "twin": "8x8"
+    },
+    {
+     "id": "8x9",
+     "a": 8,
+     "b": 9,
+     "product": 72,
+     "twin": "9x8"
+    },
+    {
+     "id": "8x10",
+     "a": 8,
+     "b": 10,
+     "product": 80,
+     "twin": "10x8"
+    },
+    {
+     "id": "8x11",
+     "a": 8,
+     "b": 11,
+     "product": 88,
+     "twin": "11x8"
+    },
+    {
+     "id": "8x12",
+     "a": 8,
+     "b": 12,
+     "product": 96,
+     "twin": "12x8"
+    }
+   ],
+   "intro": [
+    "8x1",
+    "8x2",
+    "8x10",
+    "8x5",
+    "8x3",
+    "8x4",
+    "8x6",
+    "8x11",
+    "8x12",
+    "8x7",
+    "8x8",
+    "8x9",
+    "8x0"
+   ]
+  },
+  {
+   "table": 9,
+   "name": "9s",
+   "trick": "The digits of a 9s answer add up to 9. Also, 9 x 6 is 10 x 6 minus 6, so 60 minus 6 is 54.",
+   "skip_count": "9, 18, 27, 36, 45, 54. Count by nines, one less than the next ten each time.",
+   "story": "Nine crayons in each box: 4 boxes hold 36 crayons.",
+   "example": "4 x 9 = 36",
+   "id": "t9",
+   "facts": [
+    {
+     "id": "9x0",
+     "a": 9,
+     "b": 0,
+     "product": 0,
+     "twin": "0x9"
+    },
+    {
+     "id": "9x1",
+     "a": 9,
+     "b": 1,
+     "product": 9,
+     "twin": "1x9"
+    },
+    {
+     "id": "9x2",
+     "a": 9,
+     "b": 2,
+     "product": 18,
+     "twin": "2x9"
+    },
+    {
+     "id": "9x3",
+     "a": 9,
+     "b": 3,
+     "product": 27,
+     "twin": "3x9"
+    },
+    {
+     "id": "9x4",
+     "a": 9,
+     "b": 4,
+     "product": 36,
+     "twin": "4x9"
+    },
+    {
+     "id": "9x5",
+     "a": 9,
+     "b": 5,
+     "product": 45,
+     "twin": "5x9"
+    },
+    {
+     "id": "9x6",
+     "a": 9,
+     "b": 6,
+     "product": 54,
+     "twin": "6x9"
+    },
+    {
+     "id": "9x7",
+     "a": 9,
+     "b": 7,
+     "product": 63,
+     "twin": "7x9"
+    },
+    {
+     "id": "9x8",
+     "a": 9,
+     "b": 8,
+     "product": 72,
+     "twin": "8x9"
+    },
+    {
+     "id": "9x9",
+     "a": 9,
+     "b": 9,
+     "product": 81,
+     "twin": "9x9"
+    },
+    {
+     "id": "9x10",
+     "a": 9,
+     "b": 10,
+     "product": 90,
+     "twin": "10x9"
+    },
+    {
+     "id": "9x11",
+     "a": 9,
+     "b": 11,
+     "product": 99,
+     "twin": "11x9"
+    },
+    {
+     "id": "9x12",
+     "a": 9,
+     "b": 12,
+     "product": 108,
+     "twin": "12x9"
+    }
+   ],
+   "intro": [
+    "9x1",
+    "9x2",
+    "9x10",
+    "9x5",
+    "9x3",
+    "9x4",
+    "9x6",
+    "9x11",
+    "9x12",
+    "9x7",
+    "9x8",
+    "9x9",
+    "9x0"
+   ]
+  },
+  {
+   "table": 10,
+   "name": "10s",
+   "trick": "Put a 0 on the end. 10 times a number is that number with a 0 after it.",
+   "skip_count": "10, 20, 30, 40, 50, 60. Count by tens, like fingers on two hands.",
+   "story": "Each pack has 10 pencils, so 7 packs have 70 pencils.",
+   "example": "7 x 10 = 70",
+   "id": "t10",
+   "facts": [
+    {
+     "id": "10x0",
+     "a": 10,
+     "b": 0,
+     "product": 0,
+     "twin": "0x10"
+    },
+    {
+     "id": "10x1",
+     "a": 10,
+     "b": 1,
+     "product": 10,
+     "twin": "1x10"
+    },
+    {
+     "id": "10x2",
+     "a": 10,
+     "b": 2,
+     "product": 20,
+     "twin": "2x10"
+    },
+    {
+     "id": "10x3",
+     "a": 10,
+     "b": 3,
+     "product": 30,
+     "twin": "3x10"
+    },
+    {
+     "id": "10x4",
+     "a": 10,
+     "b": 4,
+     "product": 40,
+     "twin": "4x10"
+    },
+    {
+     "id": "10x5",
+     "a": 10,
+     "b": 5,
+     "product": 50,
+     "twin": "5x10"
+    },
+    {
+     "id": "10x6",
+     "a": 10,
+     "b": 6,
+     "product": 60,
+     "twin": "6x10"
+    },
+    {
+     "id": "10x7",
+     "a": 10,
+     "b": 7,
+     "product": 70,
+     "twin": "7x10"
+    },
+    {
+     "id": "10x8",
+     "a": 10,
+     "b": 8,
+     "product": 80,
+     "twin": "8x10"
+    },
+    {
+     "id": "10x9",
+     "a": 10,
+     "b": 9,
+     "product": 90,
+     "twin": "9x10"
+    },
+    {
+     "id": "10x10",
+     "a": 10,
+     "b": 10,
+     "product": 100,
+     "twin": "10x10"
+    },
+    {
+     "id": "10x11",
+     "a": 10,
+     "b": 11,
+     "product": 110,
+     "twin": "11x10"
+    },
+    {
+     "id": "10x12",
+     "a": 10,
+     "b": 12,
+     "product": 120,
+     "twin": "12x10"
+    }
+   ],
+   "intro": [
+    "10x1",
+    "10x2",
+    "10x10",
+    "10x5",
+    "10x3",
+    "10x4",
+    "10x6",
+    "10x11",
+    "10x12",
+    "10x7",
+    "10x8",
+    "10x9",
+    "10x0"
+   ]
+  },
+  {
+   "table": 11,
+   "name": "11s",
+   "trick": "Up to 11 x 9, write the digit twice. 11 x 4 is 44. For 11 x 10, 11 x 11 and 11 x 12, add the 10s fact and the 1s fact.",
+   "skip_count": "11, 22, 33, 44, 55, 66. Count by elevens.",
+   "story": "Eleven players on a soccer team: 3 teams make 33 players.",
+   "example": "3 x 11 = 33",
+   "id": "t11",
+   "facts": [
+    {
+     "id": "11x0",
+     "a": 11,
+     "b": 0,
+     "product": 0,
+     "twin": "0x11"
+    },
+    {
+     "id": "11x1",
+     "a": 11,
+     "b": 1,
+     "product": 11,
+     "twin": "1x11"
+    },
+    {
+     "id": "11x2",
+     "a": 11,
+     "b": 2,
+     "product": 22,
+     "twin": "2x11"
+    },
+    {
+     "id": "11x3",
+     "a": 11,
+     "b": 3,
+     "product": 33,
+     "twin": "3x11"
+    },
+    {
+     "id": "11x4",
+     "a": 11,
+     "b": 4,
+     "product": 44,
+     "twin": "4x11"
+    },
+    {
+     "id": "11x5",
+     "a": 11,
+     "b": 5,
+     "product": 55,
+     "twin": "5x11"
+    },
+    {
+     "id": "11x6",
+     "a": 11,
+     "b": 6,
+     "product": 66,
+     "twin": "6x11"
+    },
+    {
+     "id": "11x7",
+     "a": 11,
+     "b": 7,
+     "product": 77,
+     "twin": "7x11"
+    },
+    {
+     "id": "11x8",
+     "a": 11,
+     "b": 8,
+     "product": 88,
+     "twin": "8x11"
+    },
+    {
+     "id": "11x9",
+     "a": 11,
+     "b": 9,
+     "product": 99,
+     "twin": "9x11"
+    },
+    {
+     "id": "11x10",
+     "a": 11,
+     "b": 10,
+     "product": 110,
+     "twin": "10x11"
+    },
+    {
+     "id": "11x11",
+     "a": 11,
+     "b": 11,
+     "product": 121,
+     "twin": "11x11"
+    },
+    {
+     "id": "11x12",
+     "a": 11,
+     "b": 12,
+     "product": 132,
+     "twin": "12x11"
+    }
+   ],
+   "intro": [
+    "11x1",
+    "11x2",
+    "11x10",
+    "11x5",
+    "11x3",
+    "11x4",
+    "11x6",
+    "11x11",
+    "11x12",
+    "11x7",
+    "11x8",
+    "11x9",
+    "11x0"
+   ]
+  },
+  {
+   "table": 12,
+   "name": "12s",
+   "trick": "The 12s are the 10s plus the 2s. 12 x 6 is 60 plus 12, which is 72.",
+   "skip_count": "12, 24, 36, 48, 60, 72. Count by twelves, like eggs in a dozen.",
+   "story": "A dozen eggs is 12, so 3 dozen eggs make 36.",
+   "example": "3 x 12 = 36",
+   "id": "t12",
+   "facts": [
+    {
+     "id": "12x0",
+     "a": 12,
+     "b": 0,
+     "product": 0,
+     "twin": "0x12"
+    },
+    {
+     "id": "12x1",
+     "a": 12,
+     "b": 1,
+     "product": 12,
+     "twin": "1x12"
+    },
+    {
+     "id": "12x2",
+     "a": 12,
+     "b": 2,
+     "product": 24,
+     "twin": "2x12"
+    },
+    {
+     "id": "12x3",
+     "a": 12,
+     "b": 3,
+     "product": 36,
+     "twin": "3x12"
+    },
+    {
+     "id": "12x4",
+     "a": 12,
+     "b": 4,
+     "product": 48,
+     "twin": "4x12"
+    },
+    {
+     "id": "12x5",
+     "a": 12,
+     "b": 5,
+     "product": 60,
+     "twin": "5x12"
+    },
+    {
+     "id": "12x6",
+     "a": 12,
+     "b": 6,
+     "product": 72,
+     "twin": "6x12"
+    },
+    {
+     "id": "12x7",
+     "a": 12,
+     "b": 7,
+     "product": 84,
+     "twin": "7x12"
+    },
+    {
+     "id": "12x8",
+     "a": 12,
+     "b": 8,
+     "product": 96,
+     "twin": "8x12"
+    },
+    {
+     "id": "12x9",
+     "a": 12,
+     "b": 9,
+     "product": 108,
+     "twin": "9x12"
+    },
+    {
+     "id": "12x10",
+     "a": 12,
+     "b": 10,
+     "product": 120,
+     "twin": "10x12"
+    },
+    {
+     "id": "12x11",
+     "a": 12,
+     "b": 11,
+     "product": 132,
+     "twin": "11x12"
+    },
+    {
+     "id": "12x12",
+     "a": 12,
+     "b": 12,
+     "product": 144,
+     "twin": "12x12"
+    }
+   ],
+   "intro": [
+    "12x1",
+    "12x2",
+    "12x10",
+    "12x5",
+    "12x3",
+    "12x4",
+    "12x6",
+    "12x11",
+    "12x12",
+    "12x7",
+    "12x8",
+    "12x9",
+    "12x0"
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Quick Fire",
+   "ages": "all",
+   "minutes": 5,
+   "how": "The grown-up reads each fact aloud. The child says the answer as fast as feels comfortable, with no timer.",
+   "grown_up": "Keep it light. If a fact is missed, say the answer kindly and move on."
+  },
+  {
+   "id": "g2",
+   "title": "Skip Count Steps",
+   "ages": "7",
+   "minutes": 5,
+   "how": "Say the family's skip count together, then stop at one number and ask what comes next.",
+   "grown_up": "Use fingers or hops across the room if counting helps."
+  },
+  {
+   "id": "g3",
+   "title": "Turnaround Twins",
+   "ages": "all",
+   "minutes": 5,
+   "how": "Ask a fact, then ask its twin with the numbers swapped, such as 3 x 7 and then 7 x 3.",
+   "grown_up": "Point out that the twins share an answer, so learning one gives the other for free."
+  },
+  {
+   "id": "g4",
+   "title": "Missing Number",
+   "ages": "all",
+   "minutes": 5,
+   "how": "Say the answer and one number, and ask for the missing one, such as 6 x ? = 42.",
+   "grown_up": "If it is hard, turn it back into the plain fact first."
+  },
+  {
+   "id": "g5",
+   "title": "True or Not",
+   "ages": "all",
+   "minutes": 5,
+   "how": "Say a fact with an answer, sometimes right and sometimes one step off. The child says true or not, and fixes any wrong one.",
+   "grown_up": "Make about half of them right, so it stays fair."
+  },
+  {
+   "id": "g6",
+   "title": "Array Draw",
+   "ages": "7",
+   "minutes": 5,
+   "how": "The child draws rows of dots for a fact, such as 3 rows of 4, and counts them.",
+   "grown_up": "Paper and a pencil are all you need. Count the rows together."
+  },
+  {
+   "id": "g7",
+   "title": "Story Problems",
+   "ages": "9 to 10",
+   "minutes": 5,
+   "how": "Turn each fact into a tiny story from the family's story line, and let the child solve it.",
+   "grown_up": "Keep the story to one sentence."
+  },
+  {
+   "id": "g8",
+   "title": "Champion Round",
+   "ages": "all",
+   "minutes": 5,
+   "how": "Mix due review facts from earlier families with today's family, and see how many are answered without help.",
+   "grown_up": "Cheer the facts that came back right after a miss. Those are the comebacks."
+  }
+ ],
+ "prompts": {
+  "ask": "What is {a} x {b}?",
+  "right": "Yes, {a} x {b} = {p}.",
+  "missed": "Close try. {a} x {b} = {p}. {trick}",
+  "new_fact": "New fact: {a} x {b}. {story}",
+  "family_start": "This week we are champions of the {name}. {trick}",
+  "family_done": "Champion of the {name}! Every fact in this family is solid.",
+  "comeback": "Comeback! {a} x {b} was tricky before, and now it is right.",
+  "ready": "Ready when you are.",
+  "all_done": "That's every family. You are a Times Tables Champion!"
+ }
+}

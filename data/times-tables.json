@@ -1,0 +1,318 @@
+{
+ "meta": {
+  "plan": "Times Tables Champions",
+  "shelf": "Story Shelf",
+  "ages": "7 to 10",
+  "minutes": 5,
+  "families": 13,
+  "facts": 169,
+  "usual_settings": [
+   "Age 8",
+   "2s",
+   "After school, 4:00 PM",
+   "3 days (Mon, Wed, Fri)",
+   "Today"
+  ],
+  "base_order": [
+   2,
+   5,
+   10,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   11,
+   12,
+   1,
+   0
+  ],
+  "start_orders": {
+   "2s": [
+    2,
+    5,
+    10,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    1,
+    0
+   ],
+   "5s and 10s": [
+    5,
+    10,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    1,
+    0
+   ],
+   "pick": "the picked table first, then base_order without it"
+  },
+  "intro_order": [
+   1,
+   2,
+   10,
+   5,
+   3,
+   4,
+   6,
+   11,
+   12,
+   7,
+   8,
+   9,
+   0
+  ],
+  "new_facts_per_practice": {
+   "7": 3,
+   "8": 4,
+   "9 to 10": 4
+  },
+  "max_questions": 10,
+  "max_due_missed": 4,
+  "max_due_review": 3,
+  "boxes": {
+   "0": {
+    "name": "Again soon",
+    "interval_practice_days": 1
+   },
+   "1": {
+    "name": "Learning",
+    "interval_practice_days": 2
+   },
+   "2": {
+    "name": "Getting there",
+    "interval_practice_days": 3
+   },
+   "3": {
+    "name": "Solid",
+    "interval_practice_days": 5
+   },
+   "4": {
+    "name": "Champion",
+    "interval_practice_days": 8
+   }
+  },
+  "champion_box": 3,
+  "unanswered_rule": "After two unanswered deliveries in a row, send one short 'Ready when you are.' line once and hold new practices until the owner answers or says they are ready.",
+  "sources": "Every prompt, game, trick and explanation is written by Omega Games. Multiplication facts are not owned by anyone.",
+  "next_shelf": {
+   "heading": "When you're ready for more",
+   "picks": [
+    {
+     "name": "Daily Puzzle Break",
+     "why": "A short puzzle to chew on, also on the Story Shelf.",
+     "url": "https://x.ai/bot/94sNs4l02n5bzdldeDIk7"
+    },
+    {
+     "name": "Map of the Week",
+     "why": "One map skill a week for ages 7 to 12.",
+     "url": "https://x.ai/bot/lMJu-vhgARVmURilFWnfG"
+    },
+    {
+     "name": "Kitchen Science Lab",
+     "why": "One weekend experiment a week for ages 5 to 12.",
+     "url": "https://x.ai/bot/D_0GYcMaRUvF_7XeN1HVQ"
+    }
+   ]
+  },
+  "contact": "Questions or ideas? Contact Omega Games at john@playomega.games.",
+  "license": "Plan text by Omega Games, CC0 1.0."
+ },
+ "families": [
+  {
+   "table": 0,
+   "name": "0s",
+   "trick": "Any number of empty groups is still nothing. 0 times anything is 0.",
+   "skip_count": "0, 0, 0, 0. Every hop lands on 0.",
+   "story": "Zero bags of apples hold zero apples, however many bags you line up.",
+   "example": "6 x 0 = 0"
+  },
+  {
+   "table": 1,
+   "name": "1s",
+   "trick": "Groups of one keep the number the same. 1 times a number is that number.",
+   "skip_count": "1, 2, 3, 4. Counting by ones is just counting.",
+   "story": "One sticker on each card: seven cards hold seven stickers.",
+   "example": "7 x 1 = 7"
+  },
+  {
+   "table": 2,
+   "name": "2s",
+   "trick": "The 2s are the even numbers. Doubling a number is the same as adding it to itself.",
+   "skip_count": "2, 4, 6, 8, 10, 12. Count by twos, like pairs of shoes.",
+   "story": "Every bike has 2 wheels, so 6 bikes have 12 wheels.",
+   "example": "6 x 2 = 12"
+  },
+  {
+   "table": 3,
+   "name": "3s",
+   "trick": "Add the digits of the answer. For the 3s, the digits add up to 3, 6 or 9.",
+   "skip_count": "3, 6, 9, 12, 15, 18. Count by threes, like wheels on tricycles.",
+   "story": "Each tricycle has 3 wheels, so 4 tricycles have 12 wheels.",
+   "example": "4 x 3 = 12"
+  },
+  {
+   "table": 4,
+   "name": "4s",
+   "trick": "Double the number, then double again. 4 times 6 is 6 doubled to 12, doubled again to 24.",
+   "skip_count": "4, 8, 12, 16, 20, 24. Count by fours, like legs on chairs.",
+   "story": "Each chair has 4 legs, so 5 chairs have 20 legs.",
+   "example": "5 x 4 = 20"
+  },
+  {
+   "table": 5,
+   "name": "5s",
+   "trick": "The 5s always end in 0 or 5. Count by fives like counting nickels.",
+   "skip_count": "5, 10, 15, 20, 25, 30. Count by fives on one hand at a time.",
+   "story": "Each hand has 5 fingers, so 4 hands have 20 fingers.",
+   "example": "4 x 5 = 20"
+  },
+  {
+   "table": 6,
+   "name": "6s",
+   "trick": "The 6s are the 5s plus one more group. 6 x 7 is 5 x 7 plus 7, so 35 plus 7 is 42.",
+   "skip_count": "6, 12, 18, 24, 30, 36. Count by sixes, like eggs in half dozens.",
+   "story": "Half a dozen eggs is 6, so 3 half dozens make 18 eggs.",
+   "example": "3 x 6 = 18"
+  },
+  {
+   "table": 7,
+   "name": "7s",
+   "trick": "Break 7 into 5 and 2. 7 x 6 is 5 x 6 plus 2 x 6, so 30 plus 12 is 42.",
+   "skip_count": "7, 14, 21, 28, 35, 42. Count by sevens, one day for each day of the week.",
+   "story": "A week has 7 days, so 3 weeks have 21 days.",
+   "example": "3 x 7 = 21"
+  },
+  {
+   "table": 8,
+   "name": "8s",
+   "trick": "Double three times. 8 x 3 is 3 doubled to 6, doubled to 12, doubled to 24.",
+   "skip_count": "8, 16, 24, 32, 40, 48. Count by eights, like legs on spiders.",
+   "story": "A spider has 8 legs, so 2 spiders have 16 legs.",
+   "example": "2 x 8 = 16"
+  },
+  {
+   "table": 9,
+   "name": "9s",
+   "trick": "The digits of a 9s answer add up to 9. Also, 9 x 6 is 10 x 6 minus 6, so 60 minus 6 is 54.",
+   "skip_count": "9, 18, 27, 36, 45, 54. Count by nines, one less than the next ten each time.",
+   "story": "Nine crayons in each box: 4 boxes hold 36 crayons.",
+   "example": "4 x 9 = 36"
+  },
+  {
+   "table": 10,
+   "name": "10s",
+   "trick": "Put a 0 on the end. 10 times a number is that number with a 0 after it.",
+   "skip_count": "10, 20, 30, 40, 50, 60. Count by tens, like fingers on two hands.",
+   "story": "Each pack has 10 pencils, so 7 packs have 70 pencils.",
+   "example": "7 x 10 = 70"
+  },
+  {
+   "table": 11,
+   "name": "11s",
+   "trick": "Up to 11 x 9, write the digit twice. 11 x 4 is 44. For 11 x 10, 11 x 11 and 11 x 12, add the 10s fact and the 1s fact.",
+   "skip_count": "11, 22, 33, 44, 55, 66. Count by elevens.",
+   "story": "Eleven players on a soccer team: 3 teams make 33 players.",
+   "example": "3 x 11 = 33"
+  },
+  {
+   "table": 12,
+   "name": "12s",
+   "trick": "The 12s are the 10s plus the 2s. 12 x 6 is 60 plus 12, which is 72.",
+   "skip_count": "12, 24, 36, 48, 60, 72. Count by twelves, like eggs in a dozen.",
+   "story": "A dozen eggs is 12, so 3 dozen eggs make 36.",
+   "example": "3 x 12 = 36"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Quick Fire",
+   "ages": "all",
+   "minutes": 5,
+   "how": "The grown-up reads each fact aloud. The child says the answer as fast as feels comfortable, with no timer.",
+   "grown_up": "Keep it light. If a fact is missed, say the answer kindly and move on."
+  },
+  {
+   "id": "g2",
+   "title": "Skip Count Steps",
+   "ages": "7",
+   "minutes": 5,
+   "how": "Say the family's skip count together, then stop at one number and ask what comes next.",
+   "grown_up": "Use fingers or hops across the room if counting helps."
+  },
+  {
+   "id": "g3",
+   "title": "Turnaround Twins",
+   "ages": "all",
+   "minutes": 5,
+   "how": "Ask a fact, then ask its twin with the numbers swapped, such as 3 x 7 and then 7 x 3.",
+   "grown_up": "Point out that the twins share an answer, so learning one gives the other for free."
+  },
+  {
+   "id": "g4",
+   "title": "Missing Number",
+   "ages": "all",
+   "minutes": 5,
+   "how": "Say the answer and one number, and ask for the missing one, such as 6 x ? = 42.",
+   "grown_up": "If it is hard, turn it back into the plain fact first."
+  },
+  {
+   "id": "g5",
+   "title": "True or Not",
+   "ages": "all",
+   "minutes": 5,
+   "how": "Say a fact with an answer, sometimes right and sometimes one step off. The child says true or not, and fixes any wrong one.",
+   "grown_up": "Make about half of them right, so it stays fair."
+  },
+  {
+   "id": "g6",
+   "title": "Array Draw",
+   "ages": "7",
+   "minutes": 5,
+   "how": "The child draws rows of dots for a fact, such as 3 rows of 4, and counts them.",
+   "grown_up": "Paper and a pencil are all you need. Count the rows together."
+  },
+  {
+   "id": "g7",
+   "title": "Story Problems",
+   "ages": "9 to 10",
+   "minutes": 5,
+   "how": "Turn each fact into a tiny story from the family's story line, and let the child solve it.",
+   "grown_up": "Keep the story to one sentence."
+  },
+  {
+   "id": "g8",
+   "title": "Champion Round",
+   "ages": "all",
+   "minutes": 5,
+   "how": "Mix due review facts from earlier families with today's family, and see how many are answered without help.",
+   "grown_up": "Cheer the facts that came back right after a miss. Those are the comebacks."
+  }
+ ],
+ "prompts": {
+  "ask": "What is {a} x {b}?",
+  "right": "Yes, {a} x {b} = {p}.",
+  "missed": "Close try. {a} x {b} = {p}. {trick}",
+  "new_fact": "New fact: {a} x {b}. {story}",
+  "family_start": "This week we are champions of the {name}. {trick}",
+  "family_done": "Champion of the {name}! Every fact in this family is solid.",
+  "comeback": "Comeback! {a} x {b} was tricky before, and now it is right.",
+  "ready": "Ready when you are.",
+  "all_done": "That's every family. You are a Times Tables Champion!"
+ }
+}
